@@ -1,4 +1,4 @@
-<img width="1904" height="976" alt="image" src="https://github.com/user-attachments/assets/b49edb7b-95cb-485a-a75d-04978cd6404e" /># AWS_Security
+# AWS_Security
 
 # Automated EC2 Quarantine on AWS
 **Flow:** Simulated finding → EventBridge → Lambda → EC2 isolation + SNS email
